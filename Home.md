@@ -12,6 +12,7 @@
 - работа с локальной моделью Ollama;
 - работа с YandexGPT, GigaChat, OpenAI, OpenRouter и Codex CLI;
 - geo-сценарии для жителей через Yandex Geocoder API;
+- прием платежей для бытовых и городских услуг (в разработке);
 - Yandex Connector для пользовательских сервисов Яндекса;
 - Yandex Cloud Connector для геокодера, YandexGPT и deeplink Яндекс Go;
 - Мой домофон Уфанет;
@@ -37,6 +38,7 @@ iola ask "найди школу 29"
 - [Yandex Cloud Connector](Yandex-Cloud-Connector)
 - [Yandex Connector](Yandex-Connector)
 - [Мой домофон](Мой-домофон)
+- [Прием платежей](Прием-платежей)
 - [Облачные диски](Облачные-диски)
 - [Скиллы для жителей](Скиллы-для-жителей)
 - [Локальный инструментальный агент](Локальный-инструментальный-агент)
